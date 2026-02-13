@@ -7,7 +7,7 @@
     <a href="https://ko-fi.com/M4M3WPRD"><img width="110" alt="Buy Me a Coffee" src="buy_me_a_coffee.png" /></a>
 </p>
 
-<p align="center">This project is supported by:
+<p align="center">This project is supported by:ww
     <a href="https://www.digitalocean.com/?utm_medium=opensource&utm_source=awesome-ios">
     <img src="https://opensource.nyc3.cdn.digitaloceanspaces.com/attribution/assets/SVG/DO_Logo_horizontal_blue.svg" width="201px">
   </a>
